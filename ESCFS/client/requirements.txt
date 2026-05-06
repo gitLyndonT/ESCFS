@@ -1,0 +1,9 @@
+requests
+psutil
+pyautogui
+pygetwindow
+flask
+flask-cors
+mss
+pynput
+Pillow
